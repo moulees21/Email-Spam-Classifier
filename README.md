@@ -18,8 +18,8 @@ SMS Spam Collection dataset (spam and ham messages).
 Text cleaning, then TF-IDF vectorization, then model training and evaluation.
 
 ## Results
-- Naive Bayes Accuracy: XX.XX%
-- Logistic Regression Accuracy: XX.XX%
+- Naive Bayes Accuracy: 97.1%
+- Logistic Regression Accuracy: 95.74%
 
 ## Platform
 Google Colab
